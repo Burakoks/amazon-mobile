@@ -1,2 +1,2 @@
-# \#AmazonCloneExpo
+#AmazonCloneExpo
 
